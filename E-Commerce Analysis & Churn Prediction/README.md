@@ -15,6 +15,3 @@ Data > Directly sourced and cleaned data
 Notebooks > Source code for cleaning and analysis
 Outputs > Analysis insights, visuals and key data
 Sql > Schema creation, alteration & analysis queries
-
-## Visuals
-Include screenshots of your strongest charts and dashboard.
